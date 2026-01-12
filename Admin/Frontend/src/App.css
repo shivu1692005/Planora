@@ -1,0 +1,21 @@
+@font-face {
+    font-family: 'DM Sans Normal';
+    src: url('assets/fonts/DMSans_Normal.ttf') format('truetype');
+}
+@font-face {
+    font-family: 'DM Sans SemiBold';
+    src: url('assets/fonts/DMSans_SemiBold.ttf') format('truetype');
+}
+@font-face {
+    font-family: 'DM Sans Bold';
+    src: url('assets/fonts/DMSans_Bold.ttf') format('truetype');
+}
+@font-face {
+    font-family: 'DM Sans ExtraBold';
+    src: url('assets/fonts/DMSans_ExtraBold.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'Recoleta';
+    src: url('assets/fonts/Recoleta-RegularDEMO.otf') format('truetype');
+}

@@ -1,0 +1,70 @@
+🎨 Planora Color Theme (from your profile page)
+Backgrounds
+
+#0f0f0f → Main background (dark black/charcoal)
+
+#1a1a1a → Secondary background (cards, panels)
+
+#111 / #1e1e1e / #2a2a2a → Layered backgrounds, hover states, tab sections
+
+Primary Accent (Purple)
+
+#a855f7 → Highlight / active tab underline (Tailwind’s purple-500)
+
+#9333ea / #7e22ce equivalents (hover gradients, shadows)
+
+Used for: profile border, “Update Profile” button, active nav tabs
+
+Secondary Accent (Pink & Orange gradient)
+
+#ec4899 (pink-500) → text, outlines, hover states
+
+#f97316 (orange-500) → gradient start for “Become Organizer”
+
+Combo gradient → Orange → Pink (buttons and links)
+
+Danger / Alerts (Red)
+
+#ef4444 (red-500/600) → logout button, error toasts
+
+#b91c1c / #991b1b (red-700/800) → borders, blocked account state
+
+Success (Green)
+
+#22c55e (green-500) → active account badge
+
+#065f46 / #064e3b (green-800/900) → background/borders for status
+
+Other Accent Colors (used in icons)
+
+#c084fc (purple-400) → email icon
+
+#f472b6 (pink-400) → gender icon
+
+#facc15 (yellow-400) → city icon
+
+#4ade80 (green-400) → member since icon
+
+Text
+
+#ffffff → Primary text
+
+#d1d5db / #9ca3af (gray-300 / gray-400) → Secondary text
+
+Hover → lighter gray/white
+
+✅ Core Palette Summary
+
+Backgrounds: #0f0f0f, #1a1a1a, #111
+
+Primary: Purple (#a855f7)
+
+Secondary: Pink (#ec4899), Orange (#f97316)
+
+Danger: Red (#ef4444)
+
+Success: Green (#22c55e)
+
+Text: White (#ffffff), Gray (#9ca3af, #d1d5db)
+
+Use the following font families (already imported in app.css): DM Sans Normal, DM Sans SemiBold, DM Sans Bold, DM Sans ExtraBold, and Recoleta. 
