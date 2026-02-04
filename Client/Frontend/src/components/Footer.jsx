@@ -51,7 +51,7 @@ const Footer = () => {
             }`}>
               <Phone className={`tw-w-6 tw-h-6 tw-transition-colors ${isHovered.phone ? 'tw-text-white' : 'tw-text-purple-400'}`} />
             </div>
-            <span className="tw-text-lg tw-font-medium tw-tracking-wide tw-text-gray-200">(+91) 91570 44142</span>
+            <span className="tw-text-lg tw-font-medium tw-tracking-wide tw-text-purple-400">(+91) 91570 44142</span>
             <p className="tw-text-xs tw-text-gray-500 tw-mt-2 tw-uppercase tw-tracking-widest">Call us anytime</p>
           </div>
 
@@ -66,7 +66,7 @@ const Footer = () => {
             }`}>
               <Mail className={`tw-w-6 tw-h-6 tw-transition-colors ${isHovered.email ? 'tw-text-white' : 'tw-text-pink-400'}`} />
             </div>
-            <span className="tw-text-lg tw-font-medium tw-tracking-wide tw-text-gray-200">hello@EvenuFy.com</span>
+            <span className="tw-text-lg tw-font-medium tw-tracking-wide tw-text-pink-400">hello@evenufy.com</span>
             <p className="tw-text-xs tw-text-gray-500 tw-mt-2 tw-uppercase tw-tracking-widest">Drop a message</p>
           </div>
 
@@ -81,7 +81,7 @@ const Footer = () => {
             }`}>
               <MapPin className={`tw-w-6 tw-h-6 tw-transition-colors ${isHovered.location ? 'tw-text-white' : 'tw-text-yellow-400'}`} />
             </div>
-            <span className="tw-text-lg tw-font-medium tw-tracking-wide tw-text-gray-200">Surat, Gujarat, India</span>
+            <span className="tw-text-lg tw-font-medium tw-tracking-wide tw-text-yellow-400">Surat, Gujarat, India</span>
             <p className="tw-text-xs tw-text-gray-500 tw-mt-2 tw-uppercase tw-tracking-widest">Visit our office</p>
           </div>
         </div>
@@ -93,7 +93,7 @@ const Footer = () => {
             <div className="tw-grid tw-grid-cols-2 md:tw-grid-cols-3 tw-gap-8">
               {/* About */}
               <div data-aos="fade-right">
-                <h3 className="tw-text-sm tw-font-bold tw-uppercase tw-tracking-[0.2em] tw-mb-8 tw-text-white/90">
+                <h3 className="tw-text-sm tw-font-bold tw-uppercase tw-tracking-[0.2em] tw-text-purple-400 tw-mb-8 ">
                   Company
                 </h3>
                 <ul className="tw-space-y-4">
@@ -110,7 +110,7 @@ const Footer = () => {
 
               {/* Services */}
               <div data-aos="fade-right" data-aos-delay="100">
-                <h3 className="tw-text-sm tw-font-bold tw-uppercase tw-tracking-[0.2em] tw-mb-8 tw-text-white/90">
+                <h3 className="tw-text-sm tw-font-bold tw-uppercase tw-tracking-[0.2em] tw-mb-8 tw-text-pink-400">
                   Services
                 </h3>
                 <ul className="tw-space-y-4">
@@ -127,7 +127,7 @@ const Footer = () => {
 
               {/* Resources */}
               <div data-aos="fade-right" data-aos-delay="200">
-                <h3 className="tw-text-sm tw-font-bold tw-uppercase tw-tracking-[0.2em] tw-mb-8 tw-text-white/90">
+                <h3 className="tw-text-sm tw-font-bold tw-uppercase tw-tracking-[0.2em] tw-mb-8 tw-text-yellow-400">
                   Legal
                 </h3>
                 <ul className="tw-space-y-4">

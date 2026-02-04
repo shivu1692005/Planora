@@ -315,10 +315,10 @@ const Profile = ({ setProfilePic }) => {
                             className={`tw-inline-flex tw-items-center tw-gap-2 tw-px-4 tw-py-2 tw-rounded-full tw-text-sm tw-font-semibold tw-border ${
                               user.isBlocked
                                 ? "tw-bg-red-900/20 tw-text-red-300 tw-border-red-800"
-                                : "tw-bg-green-900/20 tw-text-green-300 tw-border-green-800"
+                                : "tw-bg-green-900/20 tw-text-green-300 tw-border-green-800 hover:tw-border-red-400 tw-transition-all tw-duration-300 tw-text-sm"
                             }`}
                           >
-                            <Shield className="tw-w-4 tw-h-4" />
+                            <Shield className="tw-w-4 tw-h-4 " />
                             {user.isBlocked
                               ? "Blocked Account"
                               : "Active Account"}

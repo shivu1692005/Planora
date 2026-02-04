@@ -313,97 +313,96 @@ const Home = () => {
       {/* Top Organizers Section - Creative Layout */}
       <section
   ref={organizersRef}
-  className="tw-relative tw-py-32 tw-px-6 tw-bg-[#080808] tw-overflow-hidden"
+  className="tw-relative tw-py-36 tw-px-6 tw-bg-gradient-to-b tw-from-[#050505] tw-via-[#080808] tw-to-black tw-overflow-hidden"
 >
   {/* Enhanced Ambient Background */}
   <div className="tw-absolute tw-inset-0 tw-pointer-events-none">
-    {/* Radial Mesh Gradients */}
-    <div className="tw-absolute tw-top-[-10%] tw-left-[-10%] tw-w-[70%] tw-h-[70%] tw-bg-[radial-gradient(circle,rgba(147,51,234,0.12)_0%,transparent_70%)] tw-blur-[100px] tw-animate-pulse"></div>
-    <div className="tw-absolute tw-bottom-[-10%] tw-right-[-10%] tw-w-[70%] tw-h-[70%] tw-bg-[radial-gradient(circle,rgba(236,72,153,0.12)_0%,transparent_70%)] tw-blur-[100px] tw-animate-pulse tw-delay-700"></div>
-    
-    {/* Subtle Grid Pattern Overlay */}
-    <div className="tw-absolute tw-inset-0 tw-opacity-[0.03] tw-bg-[url('https://www.transparenttextures.com/patterns/carbon-fibre.png')]"></div>
+    <div className="tw-absolute tw-top-[-15%] tw-left-[-15%] tw-w-[80%] tw-h-[80%] tw-bg-[radial-gradient(circle,rgba(168,85,247,0.18)_0%,transparent_70%)] tw-blur-[120px] tw-animate-pulse"></div>
+    <div className="tw-absolute tw-bottom-[-15%] tw-right-[-15%] tw-w-[80%] tw-h-[80%] tw-bg-[radial-gradient(circle,rgba(236,72,153,0.18)_0%,transparent_70%)] tw-blur-[120px] tw-animate-pulse tw-delay-700"></div>
+    <div className="tw-absolute tw-inset-0 tw-bg-[url('https://www.transparenttextures.com/patterns/dark-matter.png')] tw-opacity-[0.04]"></div>
   </div>
 
-  {/* Large Rotating Logo - Enhanced Glow */}
+  {/* Rotating Logo */}
   <div
-    className="tw-absolute tw-top-1/2 tw-left-1/2 tw-transform tw--translate-x-1/2 tw--translate-y-1/2 tw-w-[1000px] tw-h-[1000px] tw-opacity-10 tw-hidden xl:tw-block"
+    className="tw-absolute tw-top-1/2 tw-left-1/2 tw--translate-x-1/2 tw--translate-y-1/2 tw-w-[1100px] tw-h-[1100px] tw-opacity-[0.08] tw-hidden xl:tw-block"
     style={{
       backgroundImage: `url("${logo}")`,
-      backgroundSize: "contain",
       backgroundRepeat: "no-repeat",
       backgroundPosition: "center",
+      backgroundSize: "contain",
       transform: `translate(-50%, -50%) rotate(${rotate}deg)`,
-      filter: "drop-shadow(0 0 80px rgba(168, 85, 247, 0.4))",
+      filter: "drop-shadow(0 0 120px rgba(168,85,247,0.45))",
     }}
   />
 
   <div className="tw-relative tw-z-10 tw-max-w-7xl tw-mx-auto">
+    {/* Header */}
     <motion.div
-      className="tw-text-center tw-mb-24"
-      initial={{ opacity: 0, y: 30 }}
+      className="tw-text-center tw-mb-28"
+      initial={{ opacity: 0, y: 40 }}
       animate={organizersInView ? { opacity: 1, y: 0 } : {}}
-      transition={{ duration: 0.8 }}
+      transition={{ duration: 0.9 }}
     >
-      {/* Premium Glass Badge */}
       <motion.div
-        className="tw-inline-block tw-px-8 tw-py-2.5 tw-bg-white/[0.03] tw-backdrop-blur-xl tw-border tw-border-white/10 tw-rounded-full tw-mb-8 tw-shadow-[0_0_20px_rgba(168,85,247,0.15)]"
-        initial={{ opacity: 0, scale: 0.9 }}
-        animate={organizersInView ? { opacity: 1, scale: 1 } : {}}
+        className="tw-inline-flex tw-items-center tw-gap-3 tw-px-10 tw-py-3 tw-rounded-full tw-bg-white/5 tw-border tw-border-white/10 tw-backdrop-blur-xl tw-shadow-[0_0_30px_rgba(168,85,247,0.25)]"
+        initial={{ scale: 0.85, opacity: 0 }}
+        animate={organizersInView ? { scale: 1, opacity: 1 } : {}}
         transition={{ delay: 0.2 }}
       >
-        <span className="tw-text-purple-300 tw-text-sm tw-tracking-[0.2em] tw-uppercase tw-font-bold tw-flex tw-items-center tw-gap-3 tw-justify-center">
-          <Award className="tw-w-4 tw-h-4 tw-text-yellow-400 tw-animate-bounce" />
-          Meet Our Stars
+        <Award className="tw-w-5 tw-h-5 tw-text-yellow-400 tw-animate-bounce" />
+        <span className="tw-text-purple-300 tw-text-sm tw-font-extrabold tw-tracking-[0.25em]">
+          MEET OUR STARS
         </span>
       </motion.div>
-      
+
       <h2
-        className="tw-text-6xl md:tw-text-8xl tw-font-black tw-tracking-tighter"
+        className="tw-mt-10 tw-text-7xl md:tw-text-8xl tw-font-black tw-tracking-tight"
         style={{ fontFamily: "Recoleta, serif" }}
       >
-        <span className="tw-bg-gradient-to-b tw-from-white tw-via-purple-200 tw-to-purple-500 tw-bg-clip-text tw-text-transparent tw-filter tw-drop-shadow-[0_10px_30px_rgba(168,85,247,0.3)]">
+        <span className="tw-bg-gradient-to-b tw-from-white tw-via-purple-300 tw-to-purple-600 tw-bg-clip-text tw-text-transparent tw-drop-shadow-[0_20px_40px_rgba(168,85,247,0.4)]">
           Top Organizers
         </span>
       </h2>
-      <p className="tw-text-xl tw-text-gray-400 tw-mt-8 tw-max-w-2xl tw-mx-auto tw-font-medium tw-leading-relaxed">
-        Curating the extraordinary. Discover the creative minds turning visions into reality.
+
+      <p className="tw-mt-8 tw-text-lg tw-text-gray-400 tw-max-w-2xl tw-mx-auto tw-leading-relaxed">
+        Curating extraordinary experiences through creativity, precision, and passion.
       </p>
     </motion.div>
 
-    {/* Creative Staggered Layout */}
-    <div className="tw-space-y-12 lg:tw-space-y-0">
-      {/* First Card - Centerpiece */}
+    {/* Cards */}
+    <div className="tw-space-y-20 lg:tw-space-y-0">
+      {/* Center Card */}
       <motion.div
-        className="tw-flex tw-justify-center tw-mb-16 lg:tw-mb-32"
-        initial={{ opacity: 0, y: 50 }}
+        className="tw-flex tw-justify-center tw-mb-20"
+        initial={{ opacity: 0, y: 60 }}
         animate={organizersInView ? { opacity: 1, y: 0 } : {}}
-        transition={{ duration: 0.8, delay: 0.2 }}
+        transition={{ duration: 0.9 }}
       >
-        <div className="tw-w-full tw-max-w-md tw-relative tw-group" style={{ height: "550px" }}>
-          {/* Decorative Ring behind card */}
-          <div className="tw-absolute tw--inset-4 tw-bg-gradient-to-r tw-from-purple-500/20 tw-to-pink-500/20 tw-rounded-[2.5rem] tw-blur-2xl tw-opacity-0 group-hover:tw-opacity-100 tw-transition-opacity tw-duration-700"></div>
-          
+        <div className="tw-relative tw-w-full tw-max-w-md tw-group tw-h-[560px]">
+          <div className="tw-absolute tw--inset-6 tw-rounded-[2.8rem] tw-bg-gradient-to-r tw-from-purple-500/30 tw-to-pink-500/30 tw-blur-3xl tw-opacity-0 group-hover:tw-opacity-100 tw-transition-all tw-duration-700"></div>
+
           <TiltedCard
             imageSrc={Avtar.image2}
-            altText="Mr Raj"
-            captionText="Mr Raj"
-            containerHeight="550px"
+            altText="Mr Dev"
+            captionText="Mr Dev"
+            containerHeight="560px"
             containerWidth="100%"
-            imageHeight="550px"
+            imageHeight="560px"
             imageWidth="100%"
-            rotateAmplitude={15}
-            scaleOnHover={1.1}
+            rotateAmplitude={18}
+            scaleOnHover={1.12}
             showMobileWarning={false}
             showTooltip={true}
             displayOverlayContent={true}
             overlayContent={
-              <div className="tw-text-center tw-p-6 tw-bg-black/60 tw-backdrop-blur-md tw-rounded-2xl tw-border tw-border-white/10 tw-mx-4 tw-mb-4">
-                <p className="tw-text-4xl tw-font-bold tw-text-white tw-mb-1 tw-tracking-tight">Mr Raj</p>
-                <p className="tw-text-sm tw-text-purple-400 tw-uppercase tw-tracking-widest tw-font-black tw-mb-4">Creative Director</p>
-                <div className="tw-flex tw-items-center tw-justify-center tw-gap-1.5">
+              <div className="tw-text-center tw-p-7 tw-bg-black/70 tw-backdrop-blur-xl tw-rounded-2xl tw-border tw-border-white/15 tw-shadow-[0_20px_60px_rgba(0,0,0,0.6)]">
+                <p className="tw-text-4xl tw-font-extrabold tw-text-white">Mr Dev</p>
+                <p className="tw-mt-1 tw-text-purple-400 tw-text-sm tw-tracking-widest tw-font-black">
+                  Creative Director
+                </p>
+                <div className="tw-flex tw-justify-center tw-gap-2 tw-mt-4">
                   {[...Array(5)].map((_, i) => (
-                    <Star key={i} className="tw-w-5 tw-h-5 tw-text-yellow-400 tw-fill-yellow-400 tw-filter tw-drop-shadow-[0_0_8px_rgba(250,204,21,0.6)]" />
+                    <Star key={i} className="tw-w-5 tw-h-5 tw-text-yellow-400 tw-fill-yellow-400 tw-drop-shadow-[0_0_10px_rgba(250,204,21,0.8)]" />
                   ))}
                 </div>
               </div>
@@ -412,34 +411,36 @@ const Home = () => {
         </div>
       </motion.div>
 
-      {/* Bottom Two Cards - Enhanced Offset */}
-      <div className="tw-grid lg:tw-grid-cols-2 tw-gap-16 lg:tw-gap-24 tw-max-w-6xl tw-mx-auto">
-        {/* Second Card */}
+      {/* Bottom Cards */}
+      <div className="tw-grid lg:tw-grid-cols-2 tw-gap-20 tw-max-w-6xl tw-mx-auto">
+        {/* Miss Grancy */}
         <motion.div
-          className="tw-flex tw-justify-center lg:tw-justify-end lg:tw-mt-12"
-          initial={{ opacity: 0, x: -50 }}
+          className="tw-flex tw-justify-center lg:tw-justify-end"
+          initial={{ opacity: 0, x: -60 }}
           animate={organizersInView ? { opacity: 1, x: 0 } : {}}
-          transition={{ duration: 0.8, delay: 0.4 }}
+          transition={{ duration: 0.8 }}
         >
-          <div className="tw-w-full tw-max-w-sm tw-group" style={{ height: "500px" }}>
+          <div className="tw-w-full tw-max-w-sm tw-group tw-h-[520px]">
             <TiltedCard
               imageSrc={Avtar.image1}
-              altText="Miss Riya"
-              captionText="Miss Riya"
-              containerHeight="500px"
+              altText="Miss Grancy"
+              captionText="Miss Grancy"
+              containerHeight="520px"
               containerWidth="100%"
-              imageHeight="500px"
+              imageHeight="520px"
               imageWidth="100%"
-              rotateAmplitude={12}
-              scaleOnHover={1.08}
+              rotateAmplitude={14}
+              scaleOnHover={1.1}
               showMobileWarning={false}
               showTooltip={true}
               displayOverlayContent={true}
               overlayContent={
-                <div className="tw-text-center tw-p-5 tw-bg-black/60 tw-backdrop-blur-md tw-rounded-2xl tw-border tw-border-white/10 tw-mx-4 tw-mb-4">
-                  <p className="tw-text-3xl tw-font-bold tw-text-white tw-mb-1">Miss Riya</p>
-                  <p className="tw-text-xs tw-text-pink-400 tw-uppercase tw-tracking-widest tw-font-black tw-mb-4">Event Specialist</p>
-                  <div className="tw-flex tw-items-center tw-justify-center tw-gap-1">
+                <div className="tw-text-center tw-p-6 tw-bg-black/70 tw-backdrop-blur-xl tw-rounded-xl tw-border tw-border-white/15">
+                  <p className="tw-text-3xl tw-font-bold tw-text-white">Miss Grancy</p>
+                  <p className="tw-text-pink-400 tw-text-xs tw-tracking-widest tw-font-black tw-mt-1">
+                    Event Specialist
+                  </p>
+                  <div className="tw-flex tw-justify-center tw-gap-1.5 tw-mt-3">
                     {[...Array(5)].map((_, i) => (
                       <Star key={i} className="tw-w-4 tw-h-4 tw-text-yellow-400 tw-fill-yellow-400" />
                     ))}
@@ -450,32 +451,34 @@ const Home = () => {
           </div>
         </motion.div>
 
-        {/* Third Card */}
+        {/* Mr Himanshu */}
         <motion.div
-          className="tw-flex tw-justify-center lg:tw-justify-start lg:tw--mt-20"
-          initial={{ opacity: 0, x: 50 }}
+          className="tw-flex tw-justify-center lg:tw-justify-start lg:tw--mt-16"
+          initial={{ opacity: 0, x: 60 }}
           animate={organizersInView ? { opacity: 1, x: 0 } : {}}
-          transition={{ duration: 0.8, delay: 0.6 }}
+          transition={{ duration: 0.8 }}
         >
-          <div className="tw-w-full tw-max-w-sm tw-group" style={{ height: "500px" }}>
+          <div className="tw-w-full tw-max-w-sm tw-group tw-h-[520px]">
             <TiltedCard
               imageSrc={Avtar.image3}
-              altText="Mr Pratham"
-              captionText="Mr Pratham"
-              containerHeight="500px"
+              altText="Mr Himanshu"
+              captionText="Mr Himanshu"
+              containerHeight="520px"
               containerWidth="100%"
-              imageHeight="500px"
+              imageHeight="520px"
               imageWidth="100%"
-              rotateAmplitude={12}
-              scaleOnHover={1.08}
+              rotateAmplitude={14}
+              scaleOnHover={1.1}
               showMobileWarning={false}
               showTooltip={true}
               displayOverlayContent={true}
               overlayContent={
-                <div className="tw-text-center tw-p-5 tw-bg-black/60 tw-backdrop-blur-md tw-rounded-2xl tw-border tw-border-white/10 tw-mx-4 tw-mb-4">
-                  <p className="tw-text-3xl tw-font-bold tw-text-white tw-mb-1">Mr Pratham</p>
-                  <p className="tw-text-xs tw-text-yellow-400 tw-uppercase tw-tracking-widest tw-font-black tw-mb-4">Experience Curator</p>
-                  <div className="tw-flex tw-items-center tw-justify-center tw-gap-1">
+                <div className="tw-text-center tw-p-6 tw-bg-black/70 tw-backdrop-blur-xl tw-rounded-xl tw-border tw-border-white/15">
+                  <p className="tw-text-3xl tw-font-bold tw-text-white">Mr Himanshu</p>
+                  <p className="tw-text-yellow-400 tw-text-xs tw-tracking-widest tw-font-black tw-mt-1">
+                    Experience Curator
+                  </p>
+                  <div className="tw-flex tw-justify-center tw-gap-1.5 tw-mt-3">
                     {[...Array(5)].map((_, i) => (
                       <Star key={i} className="tw-w-4 tw-h-4 tw-text-yellow-400 tw-fill-yellow-400" />
                     ))}
@@ -489,6 +492,7 @@ const Home = () => {
     </div>
   </div>
 </section>
+
 
       {/* Taglines Component */}
       <PlanoraTaglines />
